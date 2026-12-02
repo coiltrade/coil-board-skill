@@ -188,7 +188,7 @@ Each scored name carries (field names as returned):
 - `opp_pct` — opportunity, 0–100. The board's headline blend.
 - `entry_q` — entry quality, 0–100. Buyable now vs extended. Timing, not advice.
 - `hold_q` — hold strength, 0–100. Trend durability.
-- `state` — `firing` / `ready` / `setup` / `wait` / `chase` / `falling`.
+- `state` — `firing` / `ready` / `setup` / `wait` / `basing` / `chase` / `falling`.
 - `sector`, `is_leader`, and (in buy-list lanes) a `window` note like `READY`.
 
 Each book carries a `regime` object: `mode`, a plain-language `verdict`, which
