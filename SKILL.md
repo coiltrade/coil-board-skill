@@ -1,15 +1,6 @@
 ---
 name: coil-board
-description: >-
-  A trading desk's discipline for an AI agent, read from Coil's scored stock
-  board: the gate (is the market worth trading today; on a cash reading open
-  nothing new, because cash is a position), where money is moving, the set-ups
-  with their entry windows, one name before any buy, and the hold state of what
-  is owned. Use when an agent needs a market read: risk-on or risk-off, which
-  S&P 500 / Nasdaq-100 / macro names are set up to buy right now, or the full
-  650+ name board with opportunity, entry-timing and hold-strength scores. Pays
-  per read in USDC on Base (eip155:8453) via the x402 protocol, no account, no
-  card, no email. Research, not investment advice.
+description: "A trading desk's discipline for an AI agent, read from Coil's scored stock board: the gate (is the market worth trading today; on a cash reading open nothing new, because cash is a position), where money is moving, the set-ups with their entry windows, one name before any buy, and the hold state of what is owned. Use when an agent needs a market read: risk-on or risk-off, which S&P 500 / Nasdaq-100 / macro names are set up to buy right now, or the full 650+ name board with opportunity, entry-timing and hold-strength scores. Pays per read in USDC on Base (eip155:8453) via the x402 protocol, no account, no card, no email. Research, not investment advice."
 license: See https://coil.trade/terms
 homepage: https://coil.trade/agents
 ---
