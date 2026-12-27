@@ -1,12 +1,12 @@
-# Coil Live
+# Coil: stock market check
 
-This plugin adds four skills that teach Claude how to use the Coil market-read connector: checking the overall market, reading one stock, checking sector rotation, and finding published research studies. It does not add commands, hooks or scripts, and it never places trades.
+This plugin adds four skills that teach Claude how to use the Coil market-read connector: checking market conditions and which names are at an entry window, reading one stock (including why it is or is not at an entry window today), checking sector rotation, and finding Coil's published research studies and graded record. It does not add commands, hooks or scripts, and it never places trades.
 
-Free to use. The plugin reads the free morning board; a Coil Live subscription is optional and only adds live intraday data.
+Free to use. The plugin reads the free board; each reply states its own date and time. A Coil Live subscription is optional and only adds live intraday data.
 
 ## Not personal investment advice
 
-Coil is an impersonal research publication. Every user gets the same reads, prepared with no knowledge of your account, holdings, goals or finances. Nothing here is personal investment advice, a recommendation, or an offer or solicitation to buy or sell any security. Coil Technologies LLC is not an investment adviser, a broker-dealer or a fiduciary. Free reads describe the board as of the date each reply states. Past or described conditions do not predict future results. You make your own decisions, and the plugin cannot place orders.
+Coil is an impersonal research publication. Every user gets the same reads, prepared with no knowledge of your account, holdings, goals or finances. Nothing here is personal investment advice, a recommendation, or an offer or solicitation to buy or sell any security. Coil Technologies LLC is not an investment adviser, a broker-dealer or a fiduciary. Free reads describe the board as of the date and time each reply states. Past or described conditions do not predict future results. You make your own decisions, and the plugin cannot place orders.
 
 ## Disclosure: paid promotion and positions
 
@@ -20,20 +20,20 @@ The plugin declares one remote MCP server, `https://mcp.coil.trade/mcp`, operate
 
 ## What data is sent
 
-Only the arguments of the tool calls Claude makes for your question, for example a ticker such as NVDA, a sector name such as Energy, or a list of up to three tickers for a hold check. These arguments reach Coil's server and may appear in its request logs; see the privacy policy: <https://coil.trade/privacy>. The skills do not send account data, brokerage details, positions, entry prices, position sizes or conversation text. The free tools need no sign-in.
+Only the arguments of the tool calls Claude makes for your question, for example a ticker such as NVDA, a sector name such as Energy, a list of up to three tickers for a hold check, or the name of a score family for the record read. These arguments reach Coil's server and may appear in its request logs; see the privacy policy: <https://coil.trade/privacy>. The skills do not send account data, brokerage details, positions, entry prices, position sizes or conversation text. The free tools need no sign-in.
 
 ## Free tier and Coil Live
 
-The free tools return a sample of each read. Stock-market reads are the latest session's morning read, dated in each reply; the crypto tools are one completed UTC close behind or a trimmed preview. The skills use the free tools by default. Tools whose names end in `_live` return intraday data to Coil Live subscribers, and the skills call them only when you ask for live or intraday data. In Claude, a `_live` call without a Coil Live sign-in returns the free morning read, and the skills tell you so; some other clients receive a payment-required response instead. Terms: <https://coil.trade/terms>
+The free tools return a sample of each read. Each reply states its own date and time. The Bitcoin and Ethereum trend read is one completed UTC close behind and stamped with `signal_close_date`, and the other crypto tools are trimmed previews. The skills use the free tools by default. Tools whose names end in `_live` return intraday data to Coil Live subscribers, and the skills call them only when you ask for live or intraday data. In Claude, a `_live` call without a Coil Live sign-in returns the free read, and the skills tell you so; some other clients receive a payment-required response instead. Terms: <https://coil.trade/terms>
 
 Coil's other products (Scanner, Mirror, the Brief) are described at <https://coil.trade/plans>; this plugin does not use them.
 
 ## Skills
 
-- `market-check`: how the market is set up, regime, leaders, rotation.
-- `stock-check`: a single stock read, plus a hold check for names you already own.
+- `market-check`: market conditions (the market regime), the names at an entry window today, leaders, rotation and Bitcoin and Ethereum trend.
+- `stock-check`: one stock in a single read, why it is or is not at an entry window today, its technical rating, and a hold check for names you already own.
 - `sector-check`: which sectors the money is moving into or out of, and a sector drill-down.
-- `research-studies`: whether Coil has published a backtest on a topic, with the pre-registered verdict.
+- `research-studies`: whether Coil has published a study on a topic, with the pre-registered verdict, and how Coil's graded score record reads, misses included.
 
 ## License
 
