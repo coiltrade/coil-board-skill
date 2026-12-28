@@ -2,7 +2,7 @@
   "mcpServers": {
     "coil": {
       "type": "http",
-      "url": "https://mcp.coil.trade/mcp"
+      "url": "https://mcp.coil.trade/claude/mcp"
     }
   }
 }

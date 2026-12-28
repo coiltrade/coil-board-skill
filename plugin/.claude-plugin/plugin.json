@@ -1,8 +1,8 @@
 {
   "name": "coil",
-  "displayName": "Coil Live",
-  "version": "0.1.7",
-  "description": "See whether market conditions favor new buys, whether a stock is at an entry window on Coil's board or already extended, and which sectors lead. Plain-English reads of the US stock market, single stocks, sector rotation and the Bitcoin and Ethereum trend, plus Coil's published research. Free and read-only. Each reply states its own date and time. It never places an order. Impersonal research, the same for every user; not personal investment advice. Coil is not paid to promote any security; its own account trades and may hold the securities it covers (coil.trade/disclosures).",
+  "displayName": "Coil: stock market signals",
+  "version": "0.1.8",
+  "description": "Ask Claude about the stock market and get a read from Coil's scored board of US stocks and ETFs: whether today is set up for new buys, which sectors are leading, which stocks the board lists at an entry window, and whether one stock is ready, needs to wait or has already run. Free, no sign-in. Read-only: it never places an order. Impersonal research, the same for every user; not personal investment advice. Coil is not paid to promote any security; its own account trades and may hold the securities it covers (coil.trade/disclosures).",
   "author": {
     "name": "Coil Technologies LLC",
     "url": "https://coil.trade"
@@ -15,24 +15,25 @@
   "supportUrl": "https://coil.trade/contact",
   "termsOfServiceUrl": "https://coil.trade/terms",
   "keywords": [
+    "stocks",
     "stock market",
-    "market regime",
-    "sector rotation",
+    "stock market today",
+    "stock signals",
+    "what to buy",
+    "good day to buy stocks",
+    "stock watchlist",
     "stock analysis",
     "stock research",
+    "market regime",
+    "sector rotation",
+    "market leaders",
     "technical analysis",
+    "technical rating",
     "swing trading",
     "S&P 500",
     "Nasdaq-100",
     "ETFs",
     "earnings",
-    "bitcoin",
-    "ethereum",
-    "crypto",
-    "backtest",
-    "market leaders",
-    "stock market today",
-    "technical rating",
     "market outlook"
   ]
 }

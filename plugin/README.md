@@ -1,6 +1,6 @@
-# Coil Live
+# Coil: stock market signals
 
-This plugin adds four skills that teach Claude how to use the Coil market-read connector: checking market conditions and which names are at an entry window, reading one stock (including why it is or is not at an entry window today), checking sector rotation, and finding Coil's published research studies and graded record. It does not add commands, hooks or scripts, and it never places trades.
+This plugin adds six skills, written instructions for questions about US stocks and ETFs that use the Coil market-read connector: the state of the market today, which names the board lists at an entry window, one stock (including why it is or is not at an entry window today), a list of tickers you type, sector rotation, and Coil's published research studies and graded record. Stocks come first; Bitcoin and Ethereum are covered only when you ask about them. It does not add commands, hooks or scripts, and it never places trades.
 
 Free to use. The plugin reads the free board; each reply states its own date and time. A Coil Live subscription is optional and only adds live intraday data.
 
@@ -16,7 +16,7 @@ Positions: yes. Coil trades its own capital in one live brokerage account, run b
 
 ## What it connects to
 
-The plugin declares one remote MCP server, `https://mcp.coil.trade/mcp`, operated by Coil Technologies LLC. This is the address of Coil's MCP connector, so installing the connector and the plugin together gives one set of tools. The plugin makes no other network requests.
+The plugin declares one remote MCP server, `https://mcp.coil.trade/claude/mcp`, operated by Coil Technologies LLC. This is the address of Coil's MCP connector, so installing the connector and the plugin together gives one set of tools. The plugin makes no other network requests.
 
 ## What data is sent
 
@@ -24,14 +24,16 @@ Only the arguments of the tool calls Claude makes for your question, for example
 
 ## Free tier and Coil Live
 
-The free tools return a sample of each read. Each reply states its own date and time. The Bitcoin and Ethereum trend read is one completed UTC close behind and stamped with `signal_close_date`, and the other crypto tools are trimmed previews. The skills use the free tools by default. Tools whose names end in `_live` return intraday data to Coil Live subscribers, and the skills call them only when you ask for live or intraday data. In Claude, a `_live` call without a Coil Live sign-in returns the free read, and the skills tell you so; some other clients receive a payment-required response instead. Terms: <https://coil.trade/terms>
+The free tools return a sample of each read. Each reply states its own date and time. When you ask about Bitcoin or Ethereum, the trend read is one completed UTC close behind and stamped with `signal_close_date`, and the other crypto tools are trimmed previews. The skills use the free tools by default. Tools whose names end in `_live` return intraday data to Coil Live subscribers, and the skills call them only when you ask for live or intraday data. In Claude, a `_live` call without a Coil Live sign-in returns the free read, and the skills tell you so; some other clients receive a payment-required response instead. Terms: <https://coil.trade/terms>
 
 Coil's other products (Scanner, Mirror, the Brief) are described at <https://coil.trade/plans>; this plugin does not use them.
 
 ## Skills
 
-- `market-check`: market conditions (the market regime), the names at an entry window today, leaders, rotation and Bitcoin and Ethereum trend.
-- `stock-check`: one stock in a single read, why it is or is not at an entry window today, its technical rating, and a hold check for names you already own.
+- `market-check`: whether today is set up for new buys (the market regime), the leading stocks, and, only when you ask, the Bitcoin and Ethereum trend.
+- `find-setups`: the names the board lists at an entry window today, a free sample. A question with an amount, an age, a goal or a risk level gets the market and sector read only, the same for every user.
+- `stock-check`: one stock in a single read, why it is or is not at an entry window today, its technical rating, and a hold check for a name you already own.
+- `watchlist-check`: the hold read for each ticker in a list you type, three at a time, with any ticker not covered named.
 - `sector-check`: which sectors the money is moving into or out of, and a sector drill-down.
 - `research-studies`: whether Coil has published a study on a topic, with the pre-registered verdict, and how Coil's graded score record reads, misses included.
 
