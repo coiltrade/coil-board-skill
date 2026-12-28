@@ -40,7 +40,7 @@ Translate with these and nothing else:
 - NAMES_ON (the S&P 500 and Nasdaq-100 books): open for new buys of single stocks. Give the size the verdict states as full size or half size, never as a percent.
 - RISK_OFF (the macro book) and CASH: closed, nothing new to buy. For Bitcoin and Ethereum, CASH means out of the market and IN means in it (long).
 - "Stocks open to buy in" a list of sectors: the sectors whose stocks the board marks open to buy.
-- READY: at an entry window. SETTING UP: forming, not yet inside its entry window. WAIT: no set-up yet. BASING: still building a base, with no set-up yet. CHASE: no entry to take right now. FALLING: its trend is falling.
+- READY: at an entry window. SETTING UP: forming, not yet inside its entry window. WAIT: no set-up yet. BASING: still building a base, with no set-up yet. CHASE: no entry now: the price has already run, or the move or the set-up carries a warning. FALLING: its trend is falling.
 - Sector flag true or false: its sector is open or not open to buy. When it is null, say it is not stated.
 - Trend state: cold is no live set-up and none close; building is no live set-up but a dip entry is close; firing is a long-entry set-up that is live.
 - Buy band high or medium: say "high band" or "medium band".

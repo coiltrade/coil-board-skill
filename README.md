@@ -18,23 +18,21 @@ Try the free board right now, no install:
 python3 scripts/coil_board.py --record
 ```
 
-Prefer tools over a script? The same board is a remote **MCP server** (33 tools in Claude clients;
-the free ones return a sample of the board from the latest session's morning read):
+Prefer tools over a script? The same board is a remote **MCP server** with read-only tools; the free
+ones return a sample of the board:
 
 ```bash
-claude mcp add --transport http coil https://mcp.coil.trade/mcp
+claude mcp add --transport http coil https://mcp.coil.trade/claude/mcp
 ```
 
 ## What it reads
 
-[Coil, a rules-based long-only stock scanner](https://coil.trade) scores 650+ US names (S&P 500, Nasdaq-100, macro ETFs) plus a long-only
-BTC/ETH trend book each market morning: opportunity percentile, entry quality, hold strength, a
+[Coil, a rules-based long-only stock scanner](https://coil.trade) scores US names (S&P 500, Nasdaq-100, macro ETFs) plus a long-only
+BTC/ETH trend book: opportunity percentile, entry quality, hold strength, a
 state, and a regime verdict per book with a permission ladder. Field meanings: [`reference.md`](reference.md).
 
-Free tiers: the morning board and MCP server (above), plus `POST /api/key` with an email for ~25
-live calls/day on the cheap slices. Paid slices are read over
-[x402](https://x402.org) (live price list: <https://coil.trade/.well-known/x402>), and the live
-intraday board is a Coil Live subscription (see <https://coil.trade>).
+The free board and MCP server (above) need no sign-in. The live intraday board is a Coil Live
+subscription (see <https://coil.trade>).
 
 ## Check the publisher before trusting it
 
@@ -56,7 +54,7 @@ longer true.
 
 ## Disclaimer
 
-Coil's free MCP server and the full tool list: [coil.trade/agents](https://coil.trade/agents).
+Coil for Claude, with the full tool list: [coil.trade/claude](https://coil.trade/claude).
 
 Impersonal research publication — **not investment advice**, not a managed account, not a signal
 service, not a guarantee of any outcome. Scores and states only: never stop prices, never target

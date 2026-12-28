@@ -37,7 +37,7 @@ Use the `_live` tools only when the user asks for live or intraday data. Check `
 
 Translate with these and nothing else:
 
-- READY: at an entry window. SETTING UP: forming, not yet inside its entry window. WAIT: no set-up yet. BASING: still building a base, with no set-up yet. CHASE: no entry to take right now. FALLING: its trend is falling.
+- READY: at an entry window. SETTING UP: forming, not yet inside its entry window. WAIT: no set-up yet. BASING: still building a base, with no set-up yet. CHASE: no entry now: the price has already run, or the move or the set-up carries a warning. FALLING: its trend is falling.
 - Sector flag true or false: its sector is open or not open to buy. When it is null, say it is not stated.
 - Trend state: cold is no live set-up and none close; building is no live set-up but a dip entry is close; firing is a long-entry set-up that is live.
 - Buy band high or medium: say "high band" or "medium band".

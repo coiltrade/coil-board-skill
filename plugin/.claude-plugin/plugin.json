@@ -1,7 +1,7 @@
 {
   "name": "coil",
-  "displayName": "Coil: stock market signals",
-  "version": "0.1.8",
+  "displayName": "Coil",
+  "version": "0.1.9",
   "description": "Ask Claude about the stock market and get a read from Coil's scored board of US stocks and ETFs: whether today is set up for new buys, which sectors are leading, which stocks the board lists at an entry window, and whether one stock is ready, needs to wait or has already run. Free, no sign-in. Read-only: it never places an order. Impersonal research, the same for every user; not personal investment advice. Coil is not paid to promote any security; its own account trades and may hold the securities it covers (coil.trade/disclosures).",
   "author": {
     "name": "Coil Technologies LLC",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://coil.trade/privacy",
-  "documentationUrl": "https://coil.trade/agents",
+  "documentationUrl": "https://coil.trade/claude",
   "supportUrl": "https://coil.trade/contact",
   "termsOfServiceUrl": "https://coil.trade/terms",
   "keywords": [

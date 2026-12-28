@@ -1,4 +1,4 @@
-# Coil: stock market signals
+# Coil
 
 This plugin adds six skills, written instructions for questions about US stocks and ETFs that use the Coil market-read connector: the state of the market today, which names the board lists at an entry window, one stock (including why it is or is not at an entry window today), a list of tickers you type, sector rotation, and Coil's published research studies and graded record. Stocks come first; Bitcoin and Ethereum are covered only when you ask about them. It does not add commands, hooks or scripts, and it never places trades.
 
