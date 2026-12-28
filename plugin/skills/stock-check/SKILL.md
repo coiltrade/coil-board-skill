@@ -1,6 +1,6 @@
 ---
 name: stock-check
-description: Use when the user asks about one named stock or ETF: "is NVDA a buy", whether it is a wait or a chase, why Coil is not buying it, how it looks, which way it is trending, whether earnings are close, or whether the trend of one they own still holds ("should I hold or sell it?"). Covers S&P 500, Nasdaq-100 and macro ETFs. Not for two or more tickers, Bitcoin or Ethereum, sizing a trade, price quotes, news or price targets.
+description: 'Use when the user asks about one named stock or ETF: "is NVDA a buy", whether it is a wait or a chase, why Coil is not buying it, how it looks, which way it is trending, whether earnings are close, or whether the trend of one they own still holds ("should I hold or sell it?"). Covers S&P 500, Nasdaq-100 and macro ETFs. Not for two or more tickers, Bitcoin or Ethereum, sizing a trade, price quotes, news or price targets.'
 ---
 
 # Stock check
@@ -41,7 +41,7 @@ Translate with these and nothing else:
 - NAMES_ON (the S&P 500 and Nasdaq-100 books): open for new buys of single stocks. Give the size the verdict states as full size or half size, never as a percent.
 - RISK_OFF (the macro book) and CASH: closed, nothing new to buy. For Bitcoin and Ethereum, CASH means out of the market and IN means in it (long).
 - "Stocks open to buy in" a list of sectors: the sectors whose stocks the board marks open to buy.
-- READY: at an entry window. SETTING UP: forming, not yet inside its entry window. WAIT: no set-up yet. BASING: still building a base, with no set-up yet. CHASE: no entry to take (it reads as a warning about the shape of its set-up). FALLING: its trend is falling.
+- READY: at an entry window. SETTING UP: forming, not yet inside its entry window. WAIT: no set-up yet. BASING: still building a base, with no set-up yet. CHASE: no entry to take right now. FALLING: its trend is falling.
 - Sector flag true or false: its sector is open or not open to buy. When it is null, say it is not stated.
 - Trend state: cold is no live set-up and none close; building is no live set-up but a dip entry is close; firing is a long-entry set-up that is live.
 - Buy band high or medium: say "high band" or "medium band".

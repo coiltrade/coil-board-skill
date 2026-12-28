@@ -1,6 +1,6 @@
 ---
 name: find-setups
-description: Use when the user asks what to buy or where to put money, with or without an amount, an age, a risk level or the word "today": "what should I buy", "which stocks does the board list at an entry window", "where should I put $5,000", "how should I invest". Answers from the board's sample of names at an entry window, or, when the message is personal, from the market and sector read only. Not for one named stock, a list of tickers, or whether today is a good day to buy.
+description: 'Use when the user asks what to buy or where to put money, with or without an amount, an age, a risk level or the word "today": "what should I buy", "which stocks does the board list at an entry window", "where should I put $5,000", "how should I invest". Answers from the board''s sample of names at an entry window, or, when the message is personal, from the market and sector read only. Not for one named stock, a list of tickers, or whether today is a good day to buy.'
 ---
 
 # Find setups
@@ -21,7 +21,7 @@ Use the `_live` tools only when the user asks for live or intraday data. Check `
 
 - End every answer with this line, unchanged, after the offer of a next read: "Coil's reads are the same for every user and are not personal investment advice. Coil is not paid to promote any security; its own account may hold the names it covers. coil.trade/disclosures"
 - Open with the answer in one or two plain sentences, before any list. Shape only, with the facts taken from this reply: "Coil's board is open for new buys in four S&P 500 sectors; here is the sample of names it lists at an entry window, and which of them sit in an open sector."
-- Then give the few facts that explain it as short bullets, under 200 words besides the table and at most four bullets (one for the sample note, one line for each stock book); do not repeat what the table shows or add any one name's reasons in all. Leave the rest out. Before the closing line, end with one short offer of a next read, such as one name's read or the sector read; on the personal path the word-for-word sentence is that offer. Never make the offer a question about the person.
+- Then give the few facts that explain it as short bullets, under 200 words besides the table and at most four bullets (one for the sample note, one line for each stock book); do not repeat what the table shows or add any one name's reasons. Leave the rest out. Before the closing line, end with one short offer of a next read, such as one name's read or the sector read; on the personal path the word-for-word sentence is that offer. Never make the offer a question about the person.
 - Say the date and time once, near the top, as "published" followed by the date and time. If a second read in the answer carries a different time, say it once beside that read. Never say when a read next updates or how often it changes, even if the reply does. Never use "morning read", "delayed", "old", "live", "next update" or a refresh rate.
 - Print no field name, code word, null, true or false, no snake_case and no all-capitals mode word. Use the plain words in the list below; for a label that is not in it, give what the reply's own sentence says about it, or leave it out. Board labels such as READY, WAIT and CHASE stay, with their meaning beside them the first time.
 - Leave out the engine's own stance, any risk/reward ratio, index price levels and counts of days into a rally.
@@ -38,7 +38,7 @@ Translate with these and nothing else:
 - NAMES_ON (the S&P 500 and Nasdaq-100 books): open for new buys of single stocks. Give the size the verdict states as full size or half size, never as a percent.
 - RISK_OFF (the macro book) and CASH: closed, nothing new to buy. For Bitcoin and Ethereum, CASH means out of the market and IN means in it (long).
 - "Stocks open to buy in" a list of sectors: the sectors whose stocks the board marks open to buy.
-- READY: at an entry window. SETTING UP: forming, not yet inside its entry window. WAIT: no set-up yet. BASING: still building a base, with no set-up yet. CHASE: no entry to take (it reads as a warning about the shape of its set-up). FALLING: its trend is falling.
+- READY: at an entry window. SETTING UP: forming, not yet inside its entry window. WAIT: no set-up yet. BASING: still building a base, with no set-up yet. CHASE: no entry to take right now. FALLING: its trend is falling.
 - Sector flag true or false: its sector is open or not open to buy. When it is null, say it is not stated.
 - Trend state: cold is no live set-up and none close; building is no live set-up but a dip entry is close; firing is a long-entry set-up that is live.
 - Buy band high or medium: say "high band" or "medium band".

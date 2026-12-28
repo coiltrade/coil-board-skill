@@ -1,6 +1,6 @@
 ---
 name: market-check
-description: Use for questions about the state of the US stock market today: is today a good day to buy stocks, is the market risk-on or risk-off, which stocks are leading the market, give me the morning read. Also the Bitcoin and Ethereum trend, only when the user asks about it. Answers from the board's market gate. Not for what to buy or where to put money (find-setups), one stock or a list of stocks, or sector detail.
+description: 'Use for questions about the state of the US stock market today: is today a good day to buy stocks, is the market risk-on or risk-off, which stocks are leading the market, give me the morning read. Also the Bitcoin and Ethereum trend, only when the user asks about it. Answers from the board''s market gate. Not for what to buy or where to put money (find-setups), one stock or a list of stocks, or sector detail.'
 ---
 
 # Market check

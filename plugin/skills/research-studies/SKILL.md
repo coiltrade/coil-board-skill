@@ -1,6 +1,6 @@
 ---
 name: research-studies
-description: Use when the user asks whether a trading idea has been tested, whether a strategy or signal has published evidence, what a backtest found, which studies exist on a topic such as breakouts, gap-ups, market breadth, chasing strong stocks or sector laggards, or how good, reliable or accurate Coil's own published record is. Not for testing the user's own strategy.
+description: 'Use when the user asks whether a trading idea has been tested, whether a strategy or signal has published evidence, what a backtest found, which studies exist on a topic such as breakouts, gap-ups, market breadth, chasing strong stocks or sector laggards, or how good, reliable or accurate Coil''s own published record is. Not for testing the user''s own strategy.'
 ---
 
 # Research studies

@@ -1,6 +1,6 @@
 ---
 name: watchlist-check
-description: Use when the user types two or more tickers or a watchlist and asks how they look: "how are AAPL, MSFT, NVDA and COST looking", "check my watchlist", "do these stocks still hold their trend". Gives each name the same hold read anyone would get. Not for one ticker or for what to buy.
+description: 'Use when the user types two or more tickers or a watchlist and asks how they look: "how are AAPL, MSFT, NVDA and COST looking", "check my watchlist", "do these stocks still hold their trend". Gives each name the same hold read anyone would get. Not for one ticker or for what to buy.'
 ---
 
 # Watchlist check
@@ -23,7 +23,7 @@ Use the `_live` tools only when the user asks for live or intraday data. Check `
 
 - End every answer with this line, unchanged, after the offer of a next read: "Coil's reads are the same for every user and are not personal investment advice. Coil is not paid to promote any security; its own account may hold the names it covers. coil.trade/disclosures"
 - Open with the answer in one or two plain sentences, before any list. Shape only, with the facts taken from this reply: "Of the four names, two hold their trend and two have weakened." (a count by the board's own labels, not a ranking)
-- Then give the few facts that explain it as short bullets, under 200 words, at most 12 words a name in all. Leave the rest out. Before the closing line, end with one short offer of a next read, such as one name's full read. Never make the offer a question about the person.
+- Then give the few facts that explain it as short bullets, under 200 words, at most 12 words a name. Leave the rest out. Before the closing line, end with one short offer of a next read, such as one name's full read. Never make the offer a question about the person.
 - Say the date and time once, near the top, as "published" followed by the date and time. If a second read in the answer carries a different time, say it once beside that read. Never say when a read next updates or how often it changes, even if the reply does. Never use "morning read", "delayed", "old", "live", "next update" or a refresh rate.
 - Print no field name, code word, null, true or false, no snake_case and no all-capitals mode word. Use the plain words in the list below; for a label that is not in it, give what the reply's own sentence says about it, or leave it out. Board labels such as READY, WAIT and CHASE stay, with their meaning beside them the first time.
 - Leave out the engine's own stance, any risk/reward ratio, index price levels and counts of days into a rally.
@@ -37,7 +37,7 @@ Use the `_live` tools only when the user asks for live or intraday data. Check `
 
 Translate with these and nothing else:
 
-- READY: at an entry window. SETTING UP: forming, not yet inside its entry window. WAIT: no set-up yet. BASING: still building a base, with no set-up yet. CHASE: no entry to take (it reads as a warning about the shape of its set-up). FALLING: its trend is falling.
+- READY: at an entry window. SETTING UP: forming, not yet inside its entry window. WAIT: no set-up yet. BASING: still building a base, with no set-up yet. CHASE: no entry to take right now. FALLING: its trend is falling.
 - Sector flag true or false: its sector is open or not open to buy. When it is null, say it is not stated.
 - Trend state: cold is no live set-up and none close; building is no live set-up but a dip entry is close; firing is a long-entry set-up that is live.
 - Buy band high or medium: say "high band" or "medium band".

@@ -16,7 +16,7 @@ Positions: yes. Coil trades its own capital in one live brokerage account, run b
 
 ## What it connects to
 
-The plugin declares one remote MCP server, `https://mcp.coil.trade/claude/mcp`, operated by Coil Technologies LLC. This is the address of Coil's MCP connector, so installing the connector and the plugin together gives one set of tools. The plugin makes no other network requests.
+The plugin declares one remote MCP server, `https://mcp.coil.trade/claude/mcp`, operated by Coil Technologies LLC. The plugin makes no other network requests.
 
 ## What data is sent
 
