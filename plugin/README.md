@@ -16,7 +16,7 @@ Positions: yes. Coil trades its own capital in one live brokerage account, run b
 
 ## What it connects to
 
-The plugin declares one remote MCP server, `https://mcp.coil.trade/mcp`, operated by Coil Technologies LLC. The plugin makes no other network requests.
+The plugin declares one remote MCP server, `https://mcp.coil.trade/claude/mcp`, operated by Coil Technologies LLC. The plugin makes no other network requests.
 
 ## What data is sent
 
@@ -24,7 +24,7 @@ Only the arguments of the tool calls Claude makes for your question, for example
 
 ## Free tier and Coil Live
 
-The free tools return a sample of each read. Each reply states its own date and time. When you ask about Bitcoin or Ethereum, the trend read is one completed UTC close behind and stamped with `signal_close_date`, and the other crypto tools are trimmed previews. The skills use the free tools by default. Tools whose names end in `_live` return intraday data to Coil Live subscribers, and the skills call them only when you ask for live or intraday data. A `_live` call without a Coil Live sign-in returns the free read or a message asking you to sign in, depending on the app, and the skills tell you so. Terms: <https://coil.trade/terms>
+The free tools return a sample of each read. Each reply states its own date and time. When you ask about Bitcoin or Ethereum, the trend read is one completed UTC close behind and stamped with `signal_close_date`, and the other crypto tools are trimmed previews. The skills use the free tools by default. Tools whose names end in `_live` return intraday data to Coil Live subscribers, and the skills call them only when you ask for live or intraday data. A `_live` call without a Coil Live sign-in returns the free read, and the skills tell you so; the few reads with no free version ask you to sign in. Terms: <https://coil.trade/terms>
 
 Coil's other products (Scanner, Mirror, the Brief) are described at <https://coil.trade/plans>; this plugin does not use them.
 

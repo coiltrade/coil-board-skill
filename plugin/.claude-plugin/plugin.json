@@ -1,8 +1,8 @@
 {
   "name": "coil",
-  "displayName": "Coil Live",
-  "version": "0.1.11",
-  "description": "Read the stock market in Claude: market regime, sector rotation, single-stock and hold checks, Bitcoin and Ethereum trend gates, and published backtest studies. Free morning reads by default; read-only, never trades. Impersonal research, the same for every user; not personal investment advice. Coil is not paid to promote any security; its own account trades and may hold the securities it covers (coil.trade/disclosures).",
+  "displayName": "Coil",
+  "version": "0.1.12",
+  "description": "Ask Claude about the stock market and get a read from Coil's scored board of US stocks and ETFs: whether today is set up for new buys, which sectors are leading, which stocks the board lists at an entry window, and whether one stock is ready, needs to wait or has already run. Free, no sign-in. Read-only: it never places an order. Impersonal research, the same for every user; not personal investment advice. Coil is not paid to promote any security; its own account trades and may hold the securities it covers (coil.trade/disclosures).",
   "author": {
     "name": "Coil Technologies LLC",
     "url": "https://coil.trade"
@@ -11,25 +11,29 @@
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://coil.trade/privacy",
-  "documentationUrl": "https://coil.trade/agents",
+  "documentationUrl": "https://coil.trade/claude",
   "supportUrl": "https://coil.trade/contact",
   "termsOfServiceUrl": "https://coil.trade/terms",
   "keywords": [
+    "stocks",
     "stock market",
-    "market regime",
-    "sector rotation",
+    "stock market today",
+    "stock signals",
+    "what to buy",
+    "good day to buy stocks",
+    "stock watchlist",
     "stock analysis",
     "stock research",
+    "market regime",
+    "sector rotation",
+    "market leaders",
     "technical analysis",
+    "technical rating",
     "swing trading",
     "S&P 500",
     "Nasdaq-100",
     "ETFs",
     "earnings",
-    "bitcoin",
-    "ethereum",
-    "crypto",
-    "backtest",
-    "market leaders"
+    "market outlook"
   ]
 }
