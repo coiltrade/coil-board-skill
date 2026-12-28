@@ -1,7 +1,7 @@
 {
   "name": "coil",
-  "displayName": "Coil: stock market check",
-  "version": "0.1.6",
+  "displayName": "Coil Live",
+  "version": "0.1.7",
   "description": "See whether market conditions favor new buys, whether a stock is at an entry window on Coil's board or already extended, and which sectors lead. Plain-English reads of the US stock market, single stocks, sector rotation and the Bitcoin and Ethereum trend, plus Coil's published research. Free and read-only. Each reply states its own date and time. It never places an order. Impersonal research, the same for every user; not personal investment advice. Coil is not paid to promote any security; its own account trades and may hold the securities it covers (coil.trade/disclosures).",
   "author": {
     "name": "Coil Technologies LLC",

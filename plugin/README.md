@@ -1,4 +1,4 @@
-# Coil: stock market check
+# Coil Live
 
 This plugin adds four skills that teach Claude how to use the Coil market-read connector: checking market conditions and which names are at an entry window, reading one stock (including why it is or is not at an entry window today), checking sector rotation, and finding Coil's published research studies and graded record. It does not add commands, hooks or scripts, and it never places trades.
 
