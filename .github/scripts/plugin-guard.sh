@@ -80,8 +80,8 @@ structure() {
   done
   [ "$n" -ge 1 ] || err "no $P/skills/*/SKILL.md found"
 
-  jq -e '(.mcpServers // {}) | length >= 1 and all(.[]; .url == "https://mcp.coil.trade/claude/mcp")' \
-    "$P/.mcp.json" >/dev/null || err "$P/.mcp.json: every server url must be exactly https://mcp.coil.trade/claude/mcp"
+  jq -e '(.mcpServers // {}) | length >= 1 and all(.[]; .url == "https://mcp.coil.trade/mcp")' \
+    "$P/.mcp.json" >/dev/null || err "$P/.mcp.json: every server url must be exactly https://mcp.coil.trade/mcp"
 }
 
 # Echo the base commit to compare against, or "" when there is none (new plugin / nothing to compare).

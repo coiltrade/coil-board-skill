@@ -18,7 +18,7 @@ Reads a single name from the Coil connector using the free tools. Each reply sta
 
 ## Live data
 
-Use the `_live` tools only when the user asks for live or intraday data. Check `data_tier.tier` in the result: if it is `delayed`, the call returned the free read, not live data, so say that and that live data needs a Coil Live sign-in. Some clients get a PaymentRequired object and no data instead; treat it the same way. Do not retry in a loop.
+Use the `_live` tools only when the user asks for live or intraday data. Check `data_tier.tier` in the result: if it is `delayed`, the call returned the free read, not live data, so say that and that live data needs a Coil Live sign-in. Some apps get a message asking for a sign-in and no data instead; treat it the same way. Do not retry in a loop.
 
 ## How to present results
 
